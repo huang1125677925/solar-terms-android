@@ -1,0 +1,23 @@
+# Gradle / Android Studio
+*.iml
+.gradle/
+/local.properties
+/.idea/
+.DS_Store
+/build/
+/app/build/
+/captures/
+.externalNativeBuild/
+.cxx/
+
+# Build outputs & signing
+*.apk
+*.ap_
+*.aab
+*.jks
+*.keystore
+!artwork/*.png
+
+# Python
+__pycache__/
+*.pyc

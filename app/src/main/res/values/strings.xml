@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">廿四节气</string>
+    <string name="brand">廿四节气</string>
+
+    <!-- 主界面 -->
+    <string name="section_hou">此时三候</string>
+    <string name="hou_current_tag">当前</string>
+    <string name="link_detail">查看节气详情</string>
+    <string name="section_widget_title">把节气放在桌面</string>
+    <string name="section_widget_desc">长按桌面空白处 → 小组件 → 「廿四节气」，即可随时查看当前节气与倒计时。</string>
+    <string name="btn_add_widget">一键添加到桌面</string>
+    <string name="widget_pin_unsupported">当前桌面不支持一键添加，请长按桌面空白处 → 小组件 → 「廿四节气」手动添加</string>
+    <string name="widget_pin_success">已请求添加桌面小组件</string>
+    <string name="footer_note">交节时刻按北京时间 (UTC+8) 计算 · 太阳视黄经算法 · 数据覆盖 2020–2060 年</string>
+
+    <!-- 详情页 -->
+    <string name="detail_back">返回</string>
+    <string name="detail_share">分享</string>
+    <string name="detail_hou">三候物候</string>
+    <string name="detail_summary">节气简介</string>
+    <string name="detail_customs">传统习俗</string>
+    <string name="detail_health">养生提示</string>
+    <string name="detail_poem">节气诗词</string>
+    <string name="detail_current_tag">当前节气</string>
+    <string name="share_chooser_title">分享节气</string>
+
+    <!-- 小组件 -->
+    <string name="widget_label">廿四节气 · 当前节气</string>
+    <string name="widget_desc">在桌面显示当前节气、当前物候与下一个节气倒计时</string>
+</resources>
